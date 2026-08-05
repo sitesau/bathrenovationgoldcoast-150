@@ -1,0 +1,19 @@
+{
+  "wheel_id": 147,
+  "structure": "umbrella",
+  "slug": "bathrenovationgoldcoast-150",
+  "project": "bathroom-renovation-gold-coast-be2046ebaf0ce9b65e63af81ed1e6",
+  "parent_t1_ref": "bathrenovationgoldcoast-001",
+  "node_role": "buffer",
+  "money_target": "bathrenovationgoldcoast.com.au",
+  "primary_kw": "bathroom renovation gold coast",
+  "intended_url": "https://bathroom-renovation-gold-coast-be2046ebaf0ce9b65e63af81ed1e6.surge.sh/",
+  "writeback_nonce": "a5b048ce081d424d",
+  "links": [
+    {
+      "target_url": "https://bathroom-renovation-gold-coast-guide.vercel.app/",
+      "anchor": "bathroom renovation gold coast",
+      "rel": "follow"
+    }
+  ]
+}
