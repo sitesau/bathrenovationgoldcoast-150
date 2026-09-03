@@ -12,4 +12,4 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-Sitemap: https://bathroom-renovation-gold-coast-be2046ebaf0ce9b65e63af81ed1e6.surge.sh/sitemap.xml
+Sitemap: https://sites-e470-2.web.app/bathroom-renovation-gold-coast-be2046ebaf0ce9b65e63af81ed1e6/sitemap.xml
